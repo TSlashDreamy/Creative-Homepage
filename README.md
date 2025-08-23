@@ -64,10 +64,6 @@ Install project with npm
 
 <img src="https://react-spring.io/spring-icon.png" width="48" alt="React spring">[**React spring**](https://react-spring.io/)
 
-## License
-
-Project licensed: [/TSlash Homepage ©️](https://tslashdreamy.github.io/#/)
-
 
 [![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
 
